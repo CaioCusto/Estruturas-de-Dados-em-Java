@@ -70,7 +70,7 @@ Os nomes são organizados e exibidos por meio do percurso In-Order da árvore.
 **1. Clone o repositório:**
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/CaioCusto/Estruturas-de-Dados-em-Java.git
 ```
 
 **2. Entre na pasta do projeto:**
